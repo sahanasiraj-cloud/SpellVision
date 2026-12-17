@@ -21,13 +21,17 @@ Unlike conventional games that rely entirely on keyboard or mouse inputs, SpellV
 
 ## Gameplay Screenshots
 
-![Main Arena](assets/screenshots/main_arena.png)
+## Gameplay Screenshots
 
-![Gesture Recognition](assets/screenshots/gesture_recognition.png)
+![Screenshot 1](assets/screenshots/Screenshot%202026-10-26%20220128.png)
 
-![Spell Casting](assets/screenshots/spell_casting.png)
+![Screenshot 2](assets/screenshots/Screenshot%202026-12-17%20150702.png)
 
-![Dark Sorcerer Battle](assets/screenshots/ai_battle.png)
+![Screenshot 3](assets/screenshots/Screenshot%202026-12-17%20150850.png)
+
+![Screenshot 4](assets/screenshots/Screenshot%202026-12-17%20150925.png)
+
+![Screenshot 5](assets/screenshots/Screenshot%202026-12-17%20151028.png)
 ## Magical Abilities
 
 The game features six distinct magical abilities, each represented by a different hand gesture.
