@@ -19,6 +19,15 @@ Unlike conventional games that rely entirely on keyboard or mouse inputs, SpellV
 
 **The core idea:** Turn your hand into a spellcasting controller.
 
+## Gameplay Screenshots
+
+![Main Arena](assets/screenshots/main_arena.png)
+
+![Gesture Recognition](assets/screenshots/gesture_recognition.png)
+
+![Spell Casting](assets/screenshots/spell_casting.png)
+
+![Dark Sorcerer Battle](assets/screenshots/ai_battle.png)
 ## Magical Abilities
 
 The game features six distinct magical abilities, each represented by a different hand gesture.
