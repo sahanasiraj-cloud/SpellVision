@@ -1,3 +1,4 @@
+![SpellVision Banner](assets/spellvision_banner.png)
 # SpellVision – AI-Powered Fantasy Spell Battle Game
 
 ### Cast Your Spells. Challenge the Dark Sorcerer. Let AI Shape the Battle.
